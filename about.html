@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple and friendly cat care guides from Purrfect Care Guides.">
+  <title>About | Purrfect Care Guides</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #383044; background: #fffdfb; line-height: 1.6; }
+    header { background: #f0e8fa; padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+    .logo { color: #563c78; font-size: 1.35rem; font-weight: bold; text-decoration: none; }
+    .menu-button { display: none; border: 0; background: #654795; color: white; padding: 9px 13px; border-radius: 7px; cursor: pointer; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    nav a { color: #443456; text-decoration: none; padding: 8px 11px; border-radius: 18px; font-size: .95rem; }
+    nav a:hover, nav a[aria-current="page"] { background: #654795; color: white; }
+    .hero { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 30px; padding: 48px 7%; background: #faf5ff; }
+    .hero h1 { color: #563c78; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 0 0 14px; }
+    .hero p { font-size: 1.08rem; max-width: 560px; }
+    .hero img { width: 100%; height: 290px; object-fit: cover; border-radius: 18px; }
+    main { max-width: 1120px; margin: auto; padding: 35px 6%; }
+    h2 { color: #563c78; margin-top: 0; }
+    .welcome, .text-section, .tip { margin-bottom: 28px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border: 1px solid #e8dff1; border-radius: 13px; overflow: hidden; background: white; padding-bottom: 17px; }
+    .card img { width: 100%; height: 170px; object-fit: cover; }
+    .card h3, .card p, .card a { margin-left: 17px; margin-right: 17px; }
+    .card h3 { color: #563c78; }
+    .card a { color: #654795; font-weight: bold; }
+    .tip { background: #f3edf9; border-left: 5px solid #9879bc; border-radius: 9px; padding: 20px; }
+    .tip p { margin-bottom: 0; }
+    li { margin: 9px 0; }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; }
+    .contact-form { display: grid; gap: 9px; }
+    input, select, textarea { width: 100%; padding: 11px; border: 1px solid #cfc3dc; border-radius: 7px; font: inherit; background: white; }
+    input:focus, select:focus, textarea:focus { outline: 2px solid #9879bc; border-color: #654795; }
+    .button { display: inline-block; border: 0; border-radius: 22px; background: #654795; color: white; padding: 11px 20px; font: inherit; cursor: pointer; text-decoration: none; }
+    .button:hover { background: #4f356f; }
+    .form-message { color: #3d7047; font-weight: bold; }
+    footer { background: #49345f; color: white; text-align: center; padding: 22px 6%; margin-top: 25px; }
+    footer a { color: white; }
+    .google-link { font-size: .9rem; }
+    @media (max-width: 760px) {
+      header { flex-wrap: wrap; }
+      .menu-button { display: block; }
+      nav { display: none; width: 100%; flex-direction: column; }
+      nav.open { display: flex; }
+      nav a { display: block; }
+      .hero { grid-template-columns: 1fr; padding: 32px 6%; }
+      .hero img { height: 230px; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .contact-layout { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .cards { grid-template-columns: 1fr; }
+      main { padding: 28px 5%; }
+      .card img { height: 200px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">🐾 Purrfect Care Guides</a>
+    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html" >Home</a>
+<a href="about.html" aria-current="page">About</a>
+<a href="nutrition.html" >Nutrition</a>
+<a href="grooming.html" >Grooming</a>
+<a href="health.html" >Health</a>
+<a href="contact.html" >Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>A little about Purrfect Care Guides</h1>
+      <p>We make everyday cat care easier to understand, one friendly guide at a time.</p>
+      <a class="button" href="nutrition.html">Explore care guides</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?w=1200" alt="A relaxed cat sitting indoors">
+  </section>
+
+  <main>
+    
+<section class="text-section"><h2>Why we created this website</h2><p>Cats bring comfort, fun and companionship into our lives. But caring for them also comes with questions. What should they eat? How often should they be brushed? When should they visit a veterinarian?</p><p>Purrfect Care Guides brings basic information together in one simple place so cat parents can feel more confident about everyday care.</p></section>
+<section class="text-section"><h2>What you will find here</h2><ul><li>Easy-to-follow nutrition tips</li><li>Simple grooming routines</li><li>Basic health and hygiene information</li><li>Helpful reminders for responsible pet care</li></ul></section>
+<section class="tip"><h2>Our promise</h2><p>We aim to share clear, caring and practical information. Online guides are not a replacement for advice from a qualified veterinarian.</p></section>
+
+    <p class="google-link">Want to find more pictures? <a href="https://www.google.com/search?tbm=isch&q=About+cat+care" target="_blank" rel="noopener noreferrer">Browse Google Images</a>.</p>
+  </main>
+
+  <footer>
+    <p>🐾 Purrfect Care Guides</p>
+    <p>Simple care. Happy cats. Lots of purrs.</p>
+    <small>© 2026 Purrfect Care Guides. Educational information only.</small>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const mainNav = document.getElementById('mainNav');
+
+    menuButton.addEventListener('click', function () {
+      const isOpen = mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', isOpen);
+      menuButton.textContent = isOpen ? 'Close ✕' : 'Menu ☰';
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (!contactForm.checkValidity()) {
+          contactForm.reportValidity();
+          return;
+        }
+        document.getElementById('formMessage').textContent =
+          'Thank you! Your demo message has been checked. It has not been sent to a server.';
+        contactForm.reset();
+      });
+    }
+  </script>
+</body>
+</html>
